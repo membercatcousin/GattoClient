@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "gattoclient",
+	"version": "${version}",
+	"name": "GattoClient",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/gattoclient/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"io.github.gattoclient.GattoClient"
+		],
+		"client": [
+			"io.github.gattoclient.client.GattoClientClient"
+		]
+	},
+	"mixins": [
+		"gattoclient.mixins.json",
+		{
+			"config": "gattoclient.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
