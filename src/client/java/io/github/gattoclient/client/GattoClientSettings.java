@@ -1,10 +1,10 @@
 package io.github.gattoclient.client;
 
 public class GattoClientSettings {
-    public static boolean fullbright = false;
+    public static boolean fullbright = true;
     public static boolean autoSprint = false;
-    public static boolean showFPS = true;
-    public static boolean showCoords = true;
+    public static boolean showFPS = false;
+    public static boolean showCoords = false;
     public static boolean hitIndicator = false;
     // Ticks between HitIndicator projection updates (reduce to lower CPU usage)
     public static int hitIndicatorInterval = 3;
